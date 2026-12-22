@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b2b">
+<title>SportZone PK | Cricket, Football & Sports</title>
+<style>
+:root{--bg:#071b2b;--panel:#102b40;--panel2:#14364e;--green:#20d49a;--muted:#a9bdca;--white:#f4f8fb}
+*{box-sizing:border-box}body{margin:0;background:#071b2b;color:var(--white);font-family:Arial,Helvetica,sans-serif}
+header{background:#061522;border-bottom:1px solid #244156;position:sticky;top:0;z-index:5}
+.nav{max-width:1120px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:24px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--green)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#d8e5ec;text-decoration:none;font-size:14px}nav a:hover{color:var(--green)}
+.hero{max-width:1120px;margin:30px auto;padding:0 20px}.hero-box{padding:42px;border-radius:22px;background:linear-gradient(120deg,#123b51,#08765f);position:relative;overflow:hidden}
+.kicker{color:#b8ffe8;font-size:12px;font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.05;margin:12px 0;max-width:650px}.hero p{color:#e0f4ee;max-width:570px;line-height:1.6}.btn{display:inline-block;background:var(--green);color:#06251d;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:8px}
+main{max-width:1120px;margin:auto;padding:0 20px 50px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:28px 0 14px}.section-head h2{font-size:22px;margin:0}.tag{font-size:11px;color:#06251d;background:var(--green);padding:6px 9px;border-radius:20px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid #214158;border-radius:15px;padding:18px}.league{font-size:12px;color:var(--muted)}.teams{display:flex;align-items:center;justify-content:space-between;margin:18px 0;font-weight:bold}.team{text-align:center;width:40%}.crest{font-size:27px;display:block;margin-bottom:7px}.vs{color:var(--green);font-size:12px}.status{color:#ffd27d;font-size:12px}.muted{color:var(--muted);font-size:13px;line-height:1.5}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.news-item{padding:13px 0;border-bottom:1px solid #28475a}.news-item:last-child{border:0}.news-item b{display:block;margin:5px 0}.pill{font-size:11px;color:var(--green);font-weight:bold}
+footer{border-top:1px solid #244156;color:var(--muted);padding:24px 20px;text-align:center;font-size:12px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.hero-box{padding:28px 22px}.nav{align-items:flex-start}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">SPORT<span>ZONE</span> PK</div><nav><a href="#home">Home</a><a href="#cricket">Cricket</a><a href="#football">Football</a><a href="#news">News</a><a href="#schedule">Schedule</a></nav></div></header>
+<section class="hero" id="home"><div class="hero-box"><div class="kicker">YOUR SPORTS. YOUR ZONE.</div><h1>Every match.<br>Every moment.</h1><p>Pakistan and international cricket, football updates, match schedules and sports headlines — all in one place.</p><a class="btn" href="#schedule">Explore matches</a></div></section>
+<main>
+<div class="section-head" id="cricket"><h2>Cricket centre</h2><span class="tag">CRICKET</span></div>
+<div class="grid">
+<article class="card"><div class="league">INTERNATIONAL CRICKET</div><div class="teams"><div class="team"><span class="crest">🇵🇰</span>Pakistan</div><div class="vs">VS</div><div class="team"><span class="crest">🇮🇳</span>India</div></div><div class="status">Fixture preview</div><p class="muted">Match information will appear here when connected to a live sports data provider.</p></article>
+<article class="card"><div class="league">T20 CRICKET</div><div class="teams"><div class="team"><span class="crest">🏏</span>Team A</div><div class="vs">VS</div><div class="team"><span class="crest">🏏</span>Team B</div></div><div class="status">Sample match card</div><p class="muted">Add verified tournament fixtures and score updates here.</p></article>
+<article class="card"><div class="league">CRICKET FEATURES</div><h3>Scores & standings</h3><p class="muted">Follow team rankings, player statistics, tournament tables and match results.</p></article>
+</div>
+<div class="section-head" id="football"><h2>Football zone</h2><span class="tag">FOOTBALL</span></div>
+<div class="grid">
+<article class="card"><div class="league">FOOTBALL</div><div class="teams"><div class="team"><span class="crest">⚽</span>Home team</div><div class="vs">VS</div><div class="team"><span class="crest">⚽</span>Away team</div></div><div class="status">Sample fixture</div><p class="muted">Replace with confirmed fixtures and live scores.</p></article>
+<article class="card"><div class="league">LEAGUES</div><h3>World football</h3><p class="muted">Premier League, La Liga, UEFA competitions and international football.</p></article>
+<article class="card"><div class="league">MATCH CENTRE</div><h3>Results & tables</h3><p class="muted">Match results, league tables and team form in one easy view.</p></article>
+</div>
+<div class="section-head" id="schedule"><h2>Match schedule</h2><span class="tag">UPCOMING</span></div>
+<div class="card"><p class="muted">This starter website uses sample content only. No live scores, fixtures or results are connected yet. Connect a licensed sports data API to publish accurate real-time information.</p></div>
+<div class="section-head" id="news"><h2>Latest sports headlines</h2></div>
+<div class="two"><div class="card"><div class="news-item"><span class="pill">CRICKET</span><b>Pakistan cricket updates</b><span class="muted">Add verified news, match reports and team announcements.</span></div><div class="news-item"><span class="pill">FOOTBALL</span><b>International football</b><span class="muted">Publish league news, results and tournament coverage.</span></div><div class="news-item"><span class="pill">FEATURES</span><b>Player stories and analysis</b><span class="muted">Share original interviews, previews and sports explainers.</span></div></div>
+<div class="card"><h3>About SportZone PK</h3><p class="muted">An independent sports information website concept for fans in Pakistan. Follow your favourite games and stay connected with the sporting world.</p><p class="muted">Contact: add your business email before publishing.</p></div></div>
+</main> fetch().)6778c9406090205303854e8c984053fcda98b6241eee354ca0f44a1472ee0367
+<footer>© 2026 SportZone PK · Demo website · Scores and fixtures are not live data.</footer>
+</body></html>
